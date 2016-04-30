@@ -13,4 +13,5 @@ All routes starts with `api/v1/auth` .
 
 | HTTP Verb    | API End Point        | Fields        |Description        |
 |--------------|----------------------|---------------|-------------------|
-| POST         |api/v1/auth/register  |......         |Register/Singup a new user|
+| POST         |api/v1/auth/register  |email, userid, password, first_name, last_name, password|Register/Singup a new user.|
+| POST         |api/v1/auth/signin    |email, password|Sign in to receive an api access token.|
