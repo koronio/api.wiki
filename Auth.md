@@ -1,4 +1,3 @@
-## Auth
 All routes starts with `api/v1` .
 
 | HTTP Verb    | API End Point        | Fields                |Description        |
