@@ -10,3 +10,7 @@ All routes starts with `api/v1/auth` .
 > Method: post <br/>
 > URI: `api/v1/auth/signin`<br/>
 > Post Parameters: [email, password]
+
+| HTTP Verb    | API End Point        | Fields        |Description        |
+|--------------|----------------------|---------------|-------------------|
+| POST         |api/v1/auth/register  |......         |Register/Singup a new user|
